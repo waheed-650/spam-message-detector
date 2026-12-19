@@ -17,7 +17,7 @@ Click green **Code** button > **Download ZIP**, then Extract it.
 
 OR use Git:
 
-    git clone https://github.com/waheedhanfy-sudo/spam-message-detector.git
+    git clone https://github.com/waheed-650/spam-message-detector.git
     cd spam-message-detector
 
 ### 2. Open in VS Code
